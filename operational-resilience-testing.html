@@ -1,14 +1,14 @@
 <!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Operational resilience testing: how to prove resilience works</title>
-<meta name="description" content="How to test operational resilience: severe but plausible scenarios, what each type of test proves, how to run a test against impact tolerances, and how to write up the result so a regulator accepts it.">
+<title>Operational resilience testing: business resilience health check</title>
+<meta name="description" content="How to test business and operational resilience: severe but plausible scenarios, five types of test, the test report and a yearly business resilience health check.">
 <link rel="canonical" href="https://risk-place.org/operational-resilience-testing.html">
 <link rel="alternate" hreflang="en" href="https://risk-place.org/operational-resilience-testing.html">
 <link rel="alternate" hreflang="ar" href="https://risk-place.org/operational-resilience-testing-ar.html">
 <link rel="alternate" hreflang="x-default" href="https://risk-place.org/operational-resilience-testing.html">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Operational resilience testing: how to prove resilience works">
-<meta property="og:description" content="How to test operational resilience: severe but plausible scenarios, what each type of test proves, how to run a test against impact tolerances, and how to write up the result so a regulator accepts it.">
+<meta property="og:title" content="Operational resilience testing: business resilience health check">
+<meta property="og:description" content="How to test business and operational resilience: severe but plausible scenarios, five types of test, the test report and a yearly business resilience health check.">
 <meta property="og:url" content="https://risk-place.org/operational-resilience-testing.html">
 <meta property="og:image" content="https://risk-place.org/assets/figures/capacity-appetite-tolerance-en.png">
 
@@ -142,8 +142,8 @@ body{min-height:100dvh;display:flex;flex-direction:column}
 
 <article class="art"><div class="wrap" id="art">
 <h2>What a test has to prove</h2>
-<p class="b">A resilience test answers one question in a form the board and the regulator both accept: <b>would this service stay inside its tolerance if the disruption happened today?</b> That framing rules out most of what organisations call testing. A backup restored successfully proves the backup works; it says nothing about whether payments kept flowing to customers.</p>
-<p class="b">Three elements make a test count. The scenario has to be <b>severe but plausible</b>, not comfortable. The measurement has to be against the <b>impact tolerance</b> of a service, not against internal recovery targets. And the result has to be <b>written down with the gaps named</b>, including the ones nobody wants in a document.</p>
+<p class="b">A resilience test answers one question in a form the board and the regulator both accept: <b>would this service stay inside its tolerance if the disruption happened today?</b> That framing rules out most of what organisations call testing. A backup restored successfully proves the backup works; it says nothing about whether payments kept flowing to customers. The same work goes by other names when it covers the whole organisation: business resilience testing, business resiliency testing or a business resilience assessment. The questions and the evidence stay the same.</p>
+<p class="b">Three elements make a test count. The scenario has to be <b>severe but plausible</b>. The measurement has to be against the <b>impact tolerance</b> of a service. And the result has to be <b>written down with the gaps named</b>, including the ones nobody wants in a document.</p>
 
 <h2>Five types of test, and what each one is worth</h2>
 <div class="tw"><table>
@@ -155,14 +155,14 @@ body{min-height:100dvh;display:flex;flex-direction:column}
 <tr><td>Service-level simulation</td><td>Days to weeks</td><td>The important business service stays inside its impact tolerance end to end</td><td>Rare combined failures</td></tr>
 <tr><td>Live disruption test</td><td>Weeks of preparation</td><td>Reality: the service is genuinely switched to its alternative and runs there</td><td>Nothing meaningful — this is the strongest evidence available</td></tr>
 </tbody></table></div>
-<p class="b">Most programmes stop at tabletops because they are safe. A tabletop is a good rehearsal of decisions and a poor test of capability. Regulators have noticed: the CBUAE, the Bank of England and the European supervisors all expect evidence that services were tested, not that meetings were held.</p>
+<p class="b">Most programmes stop at tabletops because they are safe. A tabletop is a good rehearsal of decisions and a poor test of capability. Regulators have noticed: the CBUAE, the Bank of England and the European supervisors all expect evidence that services were tested.</p>
 
 <h2>How to build a severe but plausible scenario</h2>
 <p class="b">Severe but plausible is a deliberately narrow band. Too mild and the test passes without telling you anything; too extreme and everyone dismisses the result as unrealistic. The workable rule: take a disruption that a comparable organisation has genuinely suffered somewhere in the world in the last five years, and apply it to your most concentrated dependency.</p>
 <ol class="st">
-<li><b>Start from the service, not from the threat.</b> Pick one important business service and its impact tolerance. The scenario exists to challenge that boundary.</li>
+<li><b>Start from the service.</b> Pick one important business service and its impact tolerance. The scenario exists to challenge that boundary.</li>
 <li><b>Find the concentration.</b> Where does the service depend on a single provider, a single site, a single team or a single piece of software? That is where the scenario should land.</li>
-<li><b>Remove the dependency, not the building.</b> A scenario that destroys everything teaches nothing. Take away one thing and keep the rest working.</li>
+<li><b>Remove one dependency and keep the building.</b> A scenario that destroys everything teaches nothing. Take away one thing and keep the rest working.</li>
 <li><b>Set the clock.</b> The test is against time: how long until the service breaches its tolerance, and did it.</li>
 <li><b>Decide in advance what failure looks like.</b> Agreeing the pass criteria before the test prevents the result from being renegotiated afterwards.</li>
 </ol>
@@ -182,9 +182,15 @@ body{min-height:100dvh;display:flex;flex-direction:column}
 </ol>
 <p class="b">For a tabletop exercise, the facilitator's side of these steps is covered in the <a href="tabletop-exercise-guide.html">tabletop exercise guide</a>.</p>
 
+<h2>Business resilience health check</h2>
+<p class="b">Tests prove one service at a time. A business resilience health check looks across all important services once a year and asks whether the evidence from the last twelve months still holds: the services, their tolerances, the dependencies, the test results and the open gaps. It is the review a board can read in one sitting, and the place where a business resilience assessment starts if nothing has been tested yet.</p>
+<div class="tw"><table class="tbl"><thead><tr><th>What is checked</th><th>Question</th><th>Evidence</th></tr></thead><tbody><tr><td>Important services and tolerances</td><td>Is the list current after new products, sites and outsourcing?</td><td>Approved list with dates</td></tr><tr><td>Dependencies</td><td>Has any service gained a new single point of failure?</td><td>Updated dependency map</td></tr><tr><td>Test results</td><td>Did every important service face a meaningful test this year, and did it stay inside its tolerance?</td><td>Test reports with times against tolerance</td></tr><tr><td>Open gaps</td><td>Are the gaps from earlier tests closed and retested?</td><td>Gap log with owners and dates</td></tr><tr><td>Plans and workarounds</td><td>Do plans and manual workarounds match the current systems?</td><td>Review dates, records of workaround trials</td></tr><tr><td>People and suppliers</td><td>Are deputies, contacts and supplier commitments current?</td><td>Contact check, supplier evidence</td></tr><tr><td>Crisis management and communication</td><td>Has the crisis team been exercised with its current members?</td><td>Exercise report</td></tr></tbody></table></div>
+<p class="b">How often: the full health check once a year, ahead of the board's annual review of resilience; a short quarterly check of what changed, covering new systems, suppliers, sites and organisational changes; and an out-of-cycle check after any real incident or material change. The output fits on one page per service: green, amber or red, with every gap owned and dated. The recovery objectives worksheet below records tested times against targets, which is the core of the check.</p>
+
+
 <h2>Testing in banking: what supervisors look for</h2>
 <p class="b">For financial institutions in the Gulf the requirement is explicit. The <a href="cbuae-operational-resilience.html">CBUAE operational resilience regulation</a> expects mapped important business services, agreed impact tolerances and evidence of testing against severe but plausible scenarios, with results reviewed by the board. The transition period ended on 16 September 2026, and the evidence supervisors ask for is the test file: scenario, measurement, gaps, owners, dates.</p>
-<p class="b">The common finding in reviews is not the absence of testing. It is that the testing measured recovery of systems while the regulation asks about continuity of services. The two produce different conclusions from the same incident.</p>
+<p class="b">The common finding in reviews is that the testing measured recovery of systems while the regulation asks about continuity of services. The two produce different conclusions from the same incident.</p>
 
 <h2>Writing up the result so it holds</h2>
 <p class="b">A test write-up that survives scrutiny fits on two pages: the service and its tolerance, the scenario, what actually happened against the clock, whether the tolerance held, the gaps found with an owner and a date for each, and the date of the next test. Anything longer is usually protecting someone.</p>
@@ -199,6 +205,7 @@ body{min-height:100dvh;display:flex;flex-direction:column}
 <details><summary>What makes a scenario severe but plausible?</summary><p>It must have happened somewhere to someone comparable, and it must attack a real concentration in your own dependencies. Scenarios invented to be survivable produce comfortable, useless evidence.</p></details>
 <details><summary>Who should run the test?</summary><p>The service owner runs it, the continuity or risk function designs and observes it, and internal audit reviews the evidence. A test run entirely by the team being tested rarely finds the awkward gap.</p></details>
 <details><summary>Does a passed test mean the service is resilient?</summary><p>It means the service held under that scenario on that day. Resilience is a claim about the future, so the value of a test lies as much in the gaps it exposes as in the pass.</p></details>
+<details><summary>How is a business resilience health check different from a resilience test?</summary><p>A test breaks one dependency and measures one service against its tolerance. A health check reviews all important services once a year against the evidence already collected, finds where it has gone stale and decides which services to test next.</p></details>
 </div>
 
 <section class="progblock">
