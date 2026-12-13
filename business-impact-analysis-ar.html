@@ -115,7 +115,17 @@ body{min-height:100dvh;display:flex;flex-direction:column}
 .sfoot .lg2{font-size:15px;color:#fff;font-weight:600;letter-spacing:-0.02em}
 .sfoot .lg2 b{color:#C4571C}
 /*progblock*/.progblock{margin:56px 0;border-top:none;padding-top:0;font-family:'Figtree','IBM Plex Sans Arabic',system-ui,sans-serif}.progblock .pcard{display:block;background:#0D1117;color:#fff;border-radius:16px;padding:24px 26px;text-decoration:none}.progblock .pcard .k{display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#F0A868;margin-bottom:8px}html[lang="ar"] .progblock .pcard .k{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:.04em}.progblock .pcard b{display:block;font-size:19px;font-weight:600;line-height:1.3;margin-bottom:8px;color:#fff}.progblock .pcard p{margin:0 0 12px;font-size:14.5px;line-height:1.6;color:rgba(255,255,255,.78)}.progblock .pcard .go{color:#F0A868;font-weight:600;font-size:15px}.progblock .nb{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:56px}@media(max-width:700px){.progblock .nb{grid-template-columns:1fr}}.progblock .nb>div{border:1px solid #EAE7E1;border-radius:14px;padding:16px 18px;background:#F7F4EF}.progblock .nb .h{display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8A8478;margin-bottom:8px}html[lang="ar"] .progblock .nb .h{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:.04em}.progblock .nb a{display:block;color:#16181F;text-decoration:none;font-size:15px;line-height:1.45;margin:0 0 6px}.progblock .nb a:hover{color:#C4571C}
-.hnav a{white-space:nowrap}.logo .tg{white-space:nowrap}/*hdr-mobile*/.hburger{display:none;margin-inline-start:6px;background:none;border:0;font-size:24px;line-height:1;cursor:pointer;color:#16181F;padding:4px 6px}.hdr .right{display:flex;align-items:center;gap:8px}@media(max-width:960px){.hburger{display:inline-block}.hnav,.nav{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;border-bottom:1px solid #EAE7E1;flex-direction:column;align-items:flex-start;padding:14px 24px 16px;gap:12px;z-index:70;margin:0}.hnav.open,.nav.open{display:flex}.hnav a,.nav a.hm{display:block;font-size:16px;white-space:normal}.logo .tg{display:none}.hdr .in{gap:10px}}</style>
+.hnav a{white-space:nowrap}.logo .tg{white-space:nowrap}/*hdr-mobile*/.hburger{display:none;margin-inline-start:6px;background:none;border:0;font-size:24px;line-height:1;cursor:pointer;color:#16181F;padding:4px 6px}.hdr .right{display:flex;align-items:center;gap:8px}@media(max-width:960px){.hburger{display:inline-block}.hnav,.nav{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;border-bottom:1px solid #EAE7E1;flex-direction:column;align-items:flex-start;padding:14px 24px 16px;gap:12px;z-index:70;margin:0}.hnav.open,.nav.open{display:flex}.hnav a,.nav a.hm{display:block;font-size:16px;white-space:normal}.logo .tg{display:none}.hdr .in{gap:10px}}
+/*templates-dl 2026-12-12*/
+.hdl{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.hdl .n{font-size:14px;color:rgba(255,255,255,0.62)}
+.dlband{background:#F7F4EF;border:1px solid #EAE7E1;border-inline-start:3px solid #C4571C;border-radius:12px;padding:22px 24px;margin:34px 0;max-width:76ch}
+.dlband .t{font-size:19px;font-weight:600;margin:0 0 6px}
+.dlband p{margin:0 0 14px;font-size:15.5px}
+.dlband .bs{display:flex;flex-wrap:wrap;gap:10px}
+.dlband .bs .btn{font-size:15px;padding:11px 20px}
+.dlband .all{display:inline-block;margin-top:14px;font-weight:600;color:#C4571C}
+</style>
 </head>
 <body>
 <header class="hdr"><div class="wrap in">
@@ -127,6 +137,7 @@ body{min-height:100dvh;display:flex;flex-direction:column}
   <p class="kicker">دليل · منهجية · BIA</p>
   <h1>تحليل أثر الأعمال: منهجية تبدأ بالمال</h1>
   <p class="sub">تحليل الأثر هو حيث تتوقف الاستمرارية عن كونها آراء وتصبح أرقاماً: أي الأنشطة أهم، وكم يكلف اليوم الضائع، وبأي سرعة يجب التعافي. حين يُنجز صحيحاً يستغرق أسابيع — ويسدد ثمن كل قرار يليه.</p>
+  <div class="hdl"><a class="btn" href="files/bia-template-gulf.xlsx" download>تحميل: قالب تحليل الأثر على الأعمال (<span lang="en">xlsx</span>، بالإنجليزية)</a><span class="n">مجانا · بلا تسجيل</span></div>
 </div></section>
 
 <article class="art"><div class="wrap" id="art">
@@ -143,6 +154,8 @@ body{min-height:100dvh;display:flex;flex-direction:column}
 <ul><li><b>الاعتماد على الاستبيانات.</b> الأهمية المقيّمة ذاتياً تضخم كل شيء إلى &laquo;حيوي&raquo; فيفقد التحليل قدرته على ترتيب الأولويات.</li><li><b>تسوية الضرر بمتوسط.</b> تكلفة التوقف منحنى. والمتوسط يخفي الهاوية — النقطة التي يرحل عندها العملاء وتنطلق الغرامات.</li><li><b>نسيان الأثر غير المالي.</b> مخالفة تنظيمية وسلامة وسمعة: أحياناً النشاط ذو الإيراد المتواضع هو من يحمل الرخصة.</li><li><b>مرة واحدة وانتهى.</b> كتاب قواعد المصرف المركزي وNCEMA 7000 كلاهما يتوقعان تحديث التحليل مع تغير الأعمال. تحليل من 2023 يصف شركة لم تعد موجودة.</li><li><b>تخطي الموردين.</b> إذا استطاع مزود واحد إيقاف نشاط حيوي فتعطله هو سيناريوهكم — فلتنمذجوه.</li></ul>
 <h2>أسئلة شائعة</h2>
 <div class="faq"><details><summary>كم يستغرق تحليل الأثر؟</summary><p>لمؤسسة متوسطة: 2-4 أسابيع شاملة المقابلات والمنحنيات والتوفيق مع المدير المالي. الأطول يعني عادة تضخم النطاق؛ والأقصر يعني عادة استبيانات.</p></details><details><summary>كيف تُحسب تكلفة التوقف؟</summary><p>لكل نشاط: الإيراد والهامش المفقودان، والغرامات التعاقدية، والعمل الإضافي وتكاليف الاستعجال في التعافي، والتعرض التنظيمي، ومخاطر فقدان العملاء — على امتداد منحنى الأثر ومن بياناتكم المالية أنتم. الدقة أقل أهمية من الصدق؛ ±20% مقبول، وكل تقدير يحتاج رقما.</p></details><details><summary>من يجب أن يملك تحليل الأثر؟</summary><p>وظيفة الاستمرارية أو المخاطر تديره؛ وأصحاب الأنشطة يقدمون الحقائق؛ والمالية تتحقق من الأرقام؛ والقيادة توقع. التحليل الذي تملكه تقنية المعلومات وحدها يتحول إلى جرد أنظمة.</p></details><details><summary>تحليل الأثر أولاً أم تقييم المخاطر؟</summary><p>عملياً معاً: التحليل يخبركم ما المهم وبأي سرعة يجب أن يعود؛ والتقييم يخبركم ما الذي قد يسقطه. NCEMA 7000 وISO 22301 يتوقعان الاثنين.</p></details></div>
+
+<div class="dlband" id="download"><p class="t">تحميل القوالب</p><p>مجانا وبلا تسجيل. يفتح في إكسل وليبر أوفيس وجداول غوغل.</p><div class="bs"><a class="btn" href="files/bia-template-gulf.xlsx" download>قالب تحليل الأثر على الأعمال · <span lang="en">xlsx</span>، بالإنجليزية</a><a class="btn" href="files/critical-processes-register-ar.xlsx" download>سجل العمليات الحرجة · <span lang="en">xlsx</span></a></div><a class="all" href="templates-ar.html">كل القوالب الـ62 بالعربية والإنجليزية ←</a></div>
 </div></article>
 
 <section class="cluster"><div class="wrap">

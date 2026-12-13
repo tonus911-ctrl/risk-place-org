@@ -121,7 +121,17 @@ body{min-height:100dvh;display:flex;flex-direction:column}
 .sfoot .lg2 b{color:#C4571C}
 .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0 22px}
 /*progblock*/.progblock{margin:56px 0;border-top:none;padding-top:0;font-family:'Figtree','IBM Plex Sans Arabic',system-ui,sans-serif}.progblock .pcard{display:block;background:#0D1117;color:#fff;border-radius:16px;padding:24px 26px;text-decoration:none}.progblock .pcard .k{display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#F0A868;margin-bottom:8px}html[lang="ar"] .progblock .pcard .k{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:.04em}.progblock .pcard b{display:block;font-size:19px;font-weight:600;line-height:1.3;margin-bottom:8px;color:#fff}.progblock .pcard p{margin:0 0 12px;font-size:14.5px;line-height:1.6;color:rgba(255,255,255,.78)}.progblock .pcard .go{color:#F0A868;font-weight:600;font-size:15px}.progblock .nb{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:56px}@media(max-width:700px){.progblock .nb{grid-template-columns:1fr}}.progblock .nb>div{border:1px solid #EAE7E1;border-radius:14px;padding:16px 18px;background:#F7F4EF}.progblock .nb .h{display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8A8478;margin-bottom:8px}html[lang="ar"] .progblock .nb .h{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:.04em}.progblock .nb a{display:block;color:#16181F;text-decoration:none;font-size:15px;line-height:1.45;margin:0 0 6px}.progblock .nb a:hover{color:#C4571C}
-.hnav a{white-space:nowrap}.logo .tg{white-space:nowrap}/*hdr-mobile*/.hburger{display:none;margin-inline-start:6px;background:none;border:0;font-size:24px;line-height:1;cursor:pointer;color:#16181F;padding:4px 6px}.hdr .right{display:flex;align-items:center;gap:8px}@media(max-width:960px){.hburger{display:inline-block}.hnav,.nav{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;border-bottom:1px solid #EAE7E1;flex-direction:column;align-items:flex-start;padding:14px 24px 16px;gap:12px;z-index:70;margin:0}.hnav.open,.nav.open{display:flex}.hnav a,.nav a.hm{display:block;font-size:16px;white-space:normal}.logo .tg{display:none}.hdr .in{gap:10px}}</style>
+.hnav a{white-space:nowrap}.logo .tg{white-space:nowrap}/*hdr-mobile*/.hburger{display:none;margin-inline-start:6px;background:none;border:0;font-size:24px;line-height:1;cursor:pointer;color:#16181F;padding:4px 6px}.hdr .right{display:flex;align-items:center;gap:8px}@media(max-width:960px){.hburger{display:inline-block}.hnav,.nav{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;border-bottom:1px solid #EAE7E1;flex-direction:column;align-items:flex-start;padding:14px 24px 16px;gap:12px;z-index:70;margin:0}.hnav.open,.nav.open{display:flex}.hnav a,.nav a.hm{display:block;font-size:16px;white-space:normal}.logo .tg{display:none}.hdr .in{gap:10px}}
+/*templates-dl 2026-12-12*/
+.hdl{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.hdl .n{font-size:14px;color:rgba(255,255,255,0.62)}
+.dlband{background:#F7F4EF;border:1px solid #EAE7E1;border-inline-start:3px solid #C4571C;border-radius:12px;padding:22px 24px;margin:34px 0;max-width:76ch}
+.dlband .t{font-size:19px;font-weight:600;margin:0 0 6px}
+.dlband p{margin:0 0 14px;font-size:15.5px}
+.dlband .bs{display:flex;flex-wrap:wrap;gap:10px}
+.dlband .bs .btn{font-size:15px;padding:11px 20px}
+.dlband .all{display:inline-block;margin-top:14px;font-weight:600;color:#C4571C}
+</style>
 </head>
 <body>
 <header class="hdr"><div class="wrap in">
@@ -133,6 +143,7 @@ body{min-height:100dvh;display:flex;flex-direction:column}
   <p class="kicker" data-ui="kicker">Template · Excel · Operational resilience</p>
   <h1 data-ui="h1">Impact tolerance template: set, test and report</h1>
   <p class="sub" data-ui="sub">An impact tolerance says how much disruption to an important business service is too much. This page is the working part: how to fill in a tolerance for each service, test it and show the status to the board, with the Excel file to do it.</p>
+  <div class="hdl"><a class="btn" href="files/impact-tolerance-template.xlsx" download>Download: Impact tolerance template (xlsx)</a><span class="n">Free · no registration</span></div>
 </div></section>
 
 <article class="art"><div class="wrap" id="art">
@@ -150,6 +161,8 @@ body{min-height:100dvh;display:flex;flex-direction:column}
 <div class="callout"><p>Tolerances sheet with three worked examples and 25 empty rows, "within tolerance" calculated by formula, a board view with counts, and a short guide. Xlsx.</p><p><a class="btn" href="files/impact-tolerance-template.xlsx" download>Download xlsx (impact-tolerance-template.xlsx)</a></p><p>Need tolerances set and tested for your services: <a href="gap-assessment.html">see the gap assessment</a>. No registration, no forms.</p></div>
 <h2>Frequently asked questions</h2>
 <div class="faq"><details><summary>What is an impact tolerance?</summary><p>The maximum tolerable level of disruption to an important business service, set from the point of view of customers and the market. It is expressed at least as a maximum duration, often with a volume or data loss metric.</p></details><details><summary>How is an impact tolerance different from RTO?</summary><p>The tolerance is the point of intolerable harm to customers and the market, approved by the board. The RTO is the internal target for restoring the service and must sit inside the tolerance with a margin.</p></details><details><summary>Who approves impact tolerances?</summary><p>The board, on the proposal of management, with a review at least once a year and after major changes to the business or a serious incident.</p></details><details><summary>How do you report impact tolerance status to the board?</summary><p>One line per important business service: tolerance, worst tested disruption, within or outside, remediation and date, with counts of services within, outside and not yet tested on top.</p></details></div>
+
+<div class="dlband" id="download"><p class="t">Download the template</p><p>Free, no registration. Opens in Excel, LibreOffice and Google Sheets.</p><div class="bs"><a class="btn" href="files/impact-tolerance-template.xlsx" download>Impact tolerance template · xlsx</a></div><a class="all" href="templates.html">All 62 templates in English and Arabic →</a></div>
 </div></article>
 
 <section class="cluster"><div class="wrap">
