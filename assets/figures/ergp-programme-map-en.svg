@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 1276" width="1060" height="1276" role="img" aria-label="The ERGP programme map: six modules, 94 chapters, the artefact each module leaves in your hands, then the capstone and the numbered certificate in a public register">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 1276" width="1060" height="1276" role="img" aria-label="The ERGP programme map: six modules, 123 chapters, the artefact each module leaves in your hands, then the capstone and the numbered certificate in a public register">
 <rect x="0" y="0" width="1060" height="1276" fill="#FDFBF7"/>
 
 <text x="530" y="48" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#16181F">The ERGP programme map</text>
-<text x="530" y="82" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#5B564A">Six modules, 94 chapters, and what stays in your hands after each one</text>
+<text x="530" y="82" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#5B564A">Six modules, 123 chapters, and what stays in your hands after each one</text>
 
 <!-- module 1 -->
 <rect x="8" y="112" width="1044" height="112" rx="10" fill="#F1EEE8" stroke="#E1DCD3" stroke-width="1.5"/>
 <circle cx="60" cy="168" r="25" fill="#C4571C"/>
 <text x="60" y="176" text-anchor="middle" font-family="Consolas, monospace" font-size="21" fill="#FFFFFF">1</text>
 <text x="108" y="154" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#16181F">Resilience governance and the board</text>
-<text x="1028" y="154" text-anchor="end" font-family="Consolas, monospace" font-size="15" fill="#A34D19">19 chapters</text>
+<text x="1028" y="154" text-anchor="end" font-family="Consolas, monospace" font-size="15" fill="#A34D19">23 chapters</text>
 <text x="108" y="190" font-family="Consolas, monospace" font-size="15" letter-spacing="1.4" fill="#A34D19">STAYS WITH YOU</text>
 <text x="340" y="190" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3F3B33">Resilience governance policy and a governance map</text>
 <polygon points="53,228 67,228 60,238" fill="#C4571C"/>
@@ -19,7 +19,7 @@
 <circle cx="60" cy="296" r="25" fill="#C4571C"/>
 <text x="60" y="304" text-anchor="middle" font-family="Consolas, monospace" font-size="21" fill="#FFFFFF">2</text>
 <text x="108" y="282" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#16181F">From enterprise risk to business resilience</text>
-<text x="1028" y="282" text-anchor="end" font-family="Consolas, monospace" font-size="15" fill="#A34D19">15 chapters</text>
+<text x="1028" y="282" text-anchor="end" font-family="Consolas, monospace" font-size="15" fill="#A34D19">20 chapters</text>
 <text x="108" y="318" font-family="Consolas, monospace" font-size="15" letter-spacing="1.4" fill="#A34D19">STAYS WITH YOU</text>
 <text x="340" y="318" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3F3B33">Resilience risk register with early-warning indicators</text>
 <polygon points="53,356 67,356 60,366" fill="#C4571C"/>
@@ -29,7 +29,7 @@
 <circle cx="60" cy="424" r="25" fill="#C4571C"/>
 <text x="60" y="432" text-anchor="middle" font-family="Consolas, monospace" font-size="21" fill="#FFFFFF">3</text>
 <text x="108" y="410" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#16181F">Impact analysis and the economics of recovery</text>
-<text x="1028" y="410" text-anchor="end" font-family="Consolas, monospace" font-size="15" fill="#A34D19">15 chapters</text>
+<text x="1028" y="410" text-anchor="end" font-family="Consolas, monospace" font-size="15" fill="#A34D19">20 chapters</text>
 <text x="108" y="446" font-family="Consolas, monospace" font-size="15" letter-spacing="1.4" fill="#A34D19">STAYS WITH YOU</text>
 <text x="340" y="446" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3F3B33">Completed impact analysis with defensible targets</text>
 <polygon points="53,484 67,484 60,494" fill="#C4571C"/>
@@ -39,7 +39,7 @@
 <circle cx="60" cy="552" r="25" fill="#C4571C"/>
 <text x="60" y="560" text-anchor="middle" font-family="Consolas, monospace" font-size="21" fill="#FFFFFF">4</text>
 <text x="108" y="538" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#16181F">Crisis management and decision making</text>
-<text x="1028" y="538" text-anchor="end" font-family="Consolas, monospace" font-size="15" fill="#A34D19">15 chapters</text>
+<text x="1028" y="538" text-anchor="end" font-family="Consolas, monospace" font-size="15" fill="#A34D19">20 chapters</text>
 <text x="108" y="574" font-family="Consolas, monospace" font-size="15" letter-spacing="1.4" fill="#A34D19">STAYS WITH YOU</text>
 <text x="340" y="574" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3F3B33">Crisis response plan and an exercise scenario</text>
 <polygon points="53,612 67,612 60,622" fill="#C4571C"/>
@@ -49,7 +49,7 @@
 <circle cx="60" cy="680" r="25" fill="#C4571C"/>
 <text x="60" y="688" text-anchor="middle" font-family="Consolas, monospace" font-size="21" fill="#FFFFFF">5</text>
 <text x="108" y="666" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#16181F">Regulatory requirements for resilience</text>
-<text x="1028" y="666" text-anchor="end" font-family="Consolas, monospace" font-size="15" fill="#A34D19">15 chapters</text>
+<text x="1028" y="666" text-anchor="end" font-family="Consolas, monospace" font-size="15" fill="#A34D19">20 chapters</text>
 <text x="108" y="702" font-family="Consolas, monospace" font-size="15" letter-spacing="1.4" fill="#A34D19">STAYS WITH YOU</text>
 <text x="340" y="702" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3F3B33">Mapping matrix against the national and ISO standards</text>
 <polygon points="53,740 67,740 60,750" fill="#C4571C"/>
@@ -59,7 +59,7 @@
 <circle cx="60" cy="808" r="25" fill="#C4571C"/>
 <text x="60" y="816" text-anchor="middle" font-family="Consolas, monospace" font-size="21" fill="#FFFFFF">6</text>
 <text x="108" y="794" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#16181F">Assurance, reporting and maturity</text>
-<text x="1028" y="794" text-anchor="end" font-family="Consolas, monospace" font-size="15" fill="#A34D19">15 chapters</text>
+<text x="1028" y="794" text-anchor="end" font-family="Consolas, monospace" font-size="15" fill="#A34D19">20 chapters</text>
 <text x="108" y="830" font-family="Consolas, monospace" font-size="15" letter-spacing="1.4" fill="#A34D19">STAYS WITH YOU</text>
 <text x="340" y="830" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3F3B33">Resilience dashboard and a board report template</text>
 
@@ -68,7 +68,7 @@
 <!-- outcome 1 -->
 <rect x="8" y="916" width="1044" height="88" rx="10" fill="#F1EEE8" stroke="#E1DCD3" stroke-width="1.5"/>
 <text x="40" y="954" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#16181F">Six modules, six artefacts</text>
-<text x="40" y="984" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3F3B33">94 chapters and 24 self-check blocks</text>
+<text x="40" y="984" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3F3B33">123 chapters and 24 self-check blocks</text>
 <polygon points="523,1008 537,1008 530,1018" fill="#C4571C"/>
 
 <!-- outcome 2 -->
