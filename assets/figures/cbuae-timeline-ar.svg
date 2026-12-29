@@ -22,7 +22,7 @@
 <rect x="8" y="250" width="964" height="200" rx="10" fill="#F1EEE8" stroke="#E1DCD3" stroke-width="1.5"/>
 <text x="490" y="288" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="15" fill="#A34D19">الربع الأخير 2025 والأول 2026</text>
 <line x1="40" y1="306" x2="940" y2="306" stroke="#E1DCD3" stroke-width="1.5"/>
-<text x="490" y="340" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#3F3B33">فحص فجوات مقابل المادة 7 ونطاق القانون الجديد</text>
+<text x="490" y="340" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#3F3B33">فحص فجوات مقابل المادة 11 ونطاق القانون الجديد</text>
 <text x="490" y="368" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#3F3B33">تحديث تحليل الأثر</text>
 <text x="490" y="396" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#3F3B33">خطة معالجة معتمدة</text>
 <line x1="40" y1="414" x2="940" y2="414" stroke="#E1DCD3" stroke-width="1.5"/>
@@ -63,5 +63,5 @@
 <text x="530" y="1182" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#3F3B33">وللمصرف المركزي صلاحية تقديرية بالتمديد، ولا شيء يلزمه به، وانتظار التمديد ليس خطة</text>
 
 <text x="530" y="1252" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="15" fill="#5B564A">المصادر، المرسوم بقانون اتحادي رقم 6 لسنة 2025، المادة 184</text>
-<text x="530" y="1276" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="15" fill="#5B564A">كتاب قواعد المصرف المركزي، نظام ومعايير المخاطر التشغيلية، المادة 7</text>
+<text x="530" y="1276" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="15" fill="#5B564A">كتاب قواعد المصرف المركزي، لائحة إدارة المخاطر التشغيلية (التعميم رقم 1/2026)، المادة 11</text>
 </svg>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 1272" width="1060" height="1272" direction="rtl" role="img" aria-label="طبقتا التنظيم في الإمارات، كتاب قواعد المصرف المركزي والمادة 7، والمرسوم بقانون اتحادي رقم 6 لسنة 2025، ثم خمس محطات لملف الأدلة من السياسة الموثقة إلى التقرير المرفوع إلى المجلس">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 1272" width="1060" height="1272" direction="rtl" role="img" aria-label="طبقتا التنظيم في الإمارات، كتاب قواعد المصرف المركزي والمادة 11، والمرسوم بقانون اتحادي رقم 6 لسنة 2025، ثم خمس محطات لملف الأدلة من السياسة الموثقة إلى التقرير المرفوع إلى المجلس">
 <rect x="0" y="0" width="1060" height="1272" fill="#FDFBF7"/>
 
 <text x="530" y="48" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="28" fill="#16181F">طبقتا التنظيم، ومسار الأدلة تحتهما</text>
@@ -8,8 +8,8 @@
 <rect x="8" y="112" width="1044" height="124" rx="10" fill="#F1EEE8" stroke="#E1DCD3" stroke-width="1.5"/>
 <rect x="1046" y="126" width="5" height="96" rx="2.5" fill="#C4571C"/>
 <text x="530" y="146" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="15" fill="#A34D19">الطبقة الأولى · سارية الآن</text>
-<text x="530" y="184" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="23" fill="#16181F">كتاب قواعد المصرف المركزي، نظام ومعايير المخاطر التشغيلية</text>
-<text x="530" y="216" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#3F3B33">المادة 7، التعافي من الكوارث وإدارة استمرارية الأعمال · تنطبق على البنوك المرخصة</text>
+<text x="530" y="184" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="23" fill="#16181F">كتاب قواعد المصرف المركزي، لائحة إدارة المخاطر التشغيلية</text>
+<text x="530" y="216" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#3F3B33">المادة 11، خطط الاستمرارية والتعافي · تنطبق على المؤسسات المالية المرخصة</text>
 
 <!-- الطبقة الثانية -->
 <rect x="8" y="252" width="1044" height="124" rx="10" fill="#F1EEE8" stroke="#E1DCD3" stroke-width="1.5"/>
@@ -66,6 +66,6 @@
 <text x="530" y="1142" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#3F3B33">تتدرج كل هذه المتطلبات مع حجم المؤسسة وتعقيدها وطبيعة مخاطرها،</text>
 <text x="530" y="1168" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#3F3B33">والصغر لا يعني الإعفاء بل الحجم الصحيح</text>
 
-<text x="530" y="1224" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="15" fill="#5B564A">المصدر، كتاب قواعد المصرف المركزي، المادة 7</text>
+<text x="530" y="1224" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="15" fill="#5B564A">المصدر، كتاب قواعد المصرف المركزي، المادة 11</text>
 <text x="530" y="1248" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="15" fill="#5B564A">المرسوم بقانون اتحادي رقم 6 لسنة 2025، المادتان 149 و184</text>
 </svg>

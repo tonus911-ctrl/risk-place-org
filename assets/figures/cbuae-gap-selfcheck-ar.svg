@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 1216" width="1060" height="1216" direction="rtl" role="img" aria-label="مراجعة ذاتية مقابل المادة 7 من كتاب قواعد المصرف المركزي موزعة على أربعة مجالات وثمانية عشر سؤالا، مع الإجابات الثلاث المسموحة وثلاث نطاقات لقراءة النتيجة">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 1216" width="1060" height="1216" direction="rtl" role="img" aria-label="مراجعة ذاتية مقابل المادة 11 من لائحة المصرف المركزي موزعة على أربعة مجالات وثمانية عشر سؤالا، مع الإجابات الثلاث المسموحة وثلاث نطاقات لقراءة النتيجة">
 <rect x="0" y="0" width="1060" height="1216" fill="#FDFBF7"/>
 
 <text x="530" y="48" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="28" fill="#16181F">أربعة مجالات وثمانية عشر سؤالا وإجابة واحدة تحتسب</text>
-<text x="530" y="82" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="18" fill="#5B564A">مراجعة ذاتية مقابل المادة 7 من كتاب قواعد المصرف المركزي، ولا يحتسب إلا الدليل المؤرخ</text>
+<text x="530" y="82" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="18" fill="#5B564A">مراجعة ذاتية مقابل المادة 11 من لائحة المصرف المركزي، ولا يحتسب إلا الدليل المؤرخ</text>
 
 <!-- مقياس الإجابة -->
 <rect x="8" y="112" width="1044" height="112" rx="10" fill="#F1EEE8" stroke="#E1DCD3" stroke-width="1.5"/>
@@ -49,7 +49,7 @@
 <circle cx="1000" cy="674" r="25" fill="#C4571C"/>
 <text x="1000" y="682" text-anchor="middle" font-family="Consolas, monospace" font-size="21" fill="#FFFFFF">6</text>
 <text x="492" y="664" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="23" fill="#16181F">الاختبار والأدلة</text>
-<text x="492" y="698" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#3F3B33">اختبار خلال 12 شهرا · ملاحظات مغلقة بتواريخ · الإسناد الخارجي مغطى</text>
+<text x="492" y="698" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#3F3B33">اختبار خلال 12 شهرا · إخطار خلال 4 ساعات · الإسناد الخارجي مغطى</text>
 
 <!-- المجموع -->
 <line x1="530" y1="748" x2="530" y2="772" stroke="#C4571C" stroke-width="2.5"/><polygon points="523,770 530,784 537,770" fill="#C4571C"/>
@@ -73,5 +73,5 @@
 <text x="460" y="1112" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="23" fill="#16181F">أمام برنامج لا تصحيحات</text>
 <text x="460" y="1142" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#3F3B33">والبدء مبكرا أريح من الطابور</text>
 
-<text x="530" y="1196" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="15" fill="#5B564A">المصدر، كتاب قواعد المصرف المركزي، نظام ومعايير المخاطر التشغيلية، المادة 7 · والأسئلة موزعة على أربعة مجالات</text>
+<text x="530" y="1196" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="15" fill="#5B564A">المصدر، كتاب قواعد المصرف المركزي، لائحة إدارة المخاطر التشغيلية (التعميم رقم 1/2026) · والأسئلة موزعة على أربعة مجالات</text>
 </svg>

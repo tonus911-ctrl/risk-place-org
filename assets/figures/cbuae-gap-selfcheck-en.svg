@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 1216" width="1060" height="1216" role="img" aria-label="Self-assessment against Article 7 of the CBUAE Rulebook broken into four areas with eighteen questions, the three permitted answers, and three scoring bands">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 1216" width="1060" height="1216" role="img" aria-label="Self-assessment against Article 11 of the CBUAE operational risk regulation broken into four areas with eighteen questions, the three permitted answers, and three scoring bands">
 <rect x="0" y="0" width="1060" height="1216" fill="#FDFBF7"/>
 
 <text x="530" y="48" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#16181F">Four areas, eighteen questions, one answer that counts</text>
-<text x="530" y="82" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#5B564A">A self-assessment against Article 7 of the CBUAE Rulebook — only dated evidence scores</text>
+<text x="530" y="82" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#5B564A">A self-assessment against Article 11 of the CBUAE regulation — only dated evidence scores</text>
 
 <!-- answer scale -->
 <rect x="8" y="112" width="1044" height="112" rx="10" fill="#F1EEE8" stroke="#E1DCD3" stroke-width="1.5"/>
@@ -49,7 +49,7 @@
 <circle cx="60" cy="674" r="25" fill="#C4571C"/>
 <text x="60" y="682" text-anchor="middle" font-family="Consolas, monospace" font-size="21" fill="#FFFFFF">6</text>
 <text x="108" y="664" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#16181F">Testing and evidence</text>
-<text x="108" y="698" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3F3B33">Tested within 12 months · Findings closed with dates · Outsourced services covered</text>
+<text x="108" y="698" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3F3B33">Tested within 12 months · 4-hour notice to the CBUAE · Outsourced services covered</text>
 
 <!-- total -->
 <line x1="530" y1="748" x2="530" y2="772" stroke="#C4571C" stroke-width="2.5"/><polygon points="523,770 530,784 537,770" fill="#C4571C"/>
@@ -73,5 +73,5 @@
 <text x="290" y="1112" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#16181F">You need a programme</text>
 <text x="290" y="1142" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#3F3B33">Not a set of corrections</text>
 
-<text x="530" y="1196" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#5B564A">Source — CBUAE Rulebook, Operational Risk Regulation and Standards, Article 7 · 18 questions across four areas</text>
+<text x="530" y="1196" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#5B564A">Source — CBUAE Rulebook, Operational Risk Management Regulation (C 1/2026) · 18 questions across four areas</text>
 </svg>

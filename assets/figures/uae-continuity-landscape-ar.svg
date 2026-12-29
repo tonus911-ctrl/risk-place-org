@@ -18,7 +18,7 @@
 <rect x="8" y="316" width="1044" height="196" rx="10" fill="#F1EEE8" stroke="#C4571C" stroke-width="2"/>
 <text x="530" y="350" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="15" fill="#A34D19">إلزامي</text>
 <text x="530" y="388" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="23" fill="#16181F">المصرف المركزي</text>
-<text x="140" y="388" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#16181F">CBUAE Article 7</text>
+<text x="140" y="388" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#16181F">CBUAE Article 11</text>
 <line x1="40" y1="408" x2="1020" y2="408" stroke="#E1DCD3" stroke-width="1.5"/>
 <text x="530" y="436" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="15" fill="#5B564A">من يخضع</text>
 <text x="530" y="464" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#3F3B33">البنوك والمؤسسات المالية · شركات التأمين · مزودو خدمات الدفع</text>
@@ -51,5 +51,5 @@
 <text x="530" y="1034" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#3F3B33">تقييم فجوات من أسبوعين إلى ثلاثة</text>
 <text x="530" y="1064" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#3F3B33">ثم من ثلاثة إلى ستة أشهر حتى نظام مختبر</text>
 
-<text x="530" y="1128" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="15" fill="#5B564A">المصادر، المعيار الوطني NCEMA 7000، وكتاب قواعد المصرف المركزي المادة 7، والمرسوم بقانون اتحادي رقم 6 لسنة 2025</text>
+<text x="530" y="1128" text-anchor="middle" font-family="'Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="15" fill="#5B564A">المصادر، المعيار الوطني NCEMA 7000، وكتاب قواعد المصرف المركزي المادة 11، والمرسوم بقانون اتحادي رقم 6 لسنة 2025</text>
 </svg>
