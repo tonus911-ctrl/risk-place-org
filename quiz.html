@@ -13,14 +13,14 @@ ym(111613223,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webv
 <!-- /Yandex.Metrika counter -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Readiness check: drone incident &amp; ransomware</title>
+<title>Readiness check: drone, ransomware, cloud region loss</title>
 <link rel="canonical" href="https://risk-place.org/quiz.html">
 <link rel="alternate" hreflang="en" href="https://risk-place.org/quiz.html">
 <link rel="alternate" hreflang="x-default" href="https://risk-place.org/quiz.html">
-<meta name="description" content="Free 13-question readiness check for GCC companies: drone incident or ransomware. Result on screen in 5 minutes — no email required.">
+<meta name="description" content="Free 13-question readiness check for GCC companies: drone incident, ransomware or loss of a cloud region. Result on screen in 5 minutes — no email required.">
 <link rel="icon" type="image/png" href="favicon.png">
-<meta property="og:title" content="Readiness check: drone incident &amp; ransomware">
-<meta property="og:description" content="13 questions, 5 minutes, result on screen. Test your readiness for a drone incident or a ransomware attack.">
+<meta property="og:title" content="Readiness check: drone, ransomware, cloud region loss">
+<meta property="og:description" content="13 questions, 5 minutes, result on screen. Test your readiness for a drone incident, a ransomware attack or the loss of a cloud region.">
 <meta property="og:image" content="https://risk-place.org/hero-dubai.jpg">
 <meta property="og:url" content="https://risk-place.org/quiz.html">
 <meta property="og:type" content="website">
@@ -57,8 +57,8 @@ button{font-family:inherit}
 h1{font-size:38px;font-weight:300;line-height:1.14;letter-spacing:-0.025em;margin:0 0 14px;text-wrap:pretty}
 .sub{font-size:17.5px;font-weight:300;color:#5E636D;margin:0 0 34px;max-width:56ch}
 /* scenario cards */
-.scen{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.scard{background:#fff;border:1px solid #EAE7E1;border-radius:18px;padding:30px 28px;cursor:pointer;text-align:start;transition:transform .15s, box-shadow .15s;border-top:4px solid #C4571C}
+.scen{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.scard{background:#fff;display:flex;flex-direction:column;justify-content:flex-start;border:1px solid #EAE7E1;border-radius:18px;padding:30px 28px;cursor:pointer;text-align:start;transition:transform .15s, box-shadow .15s;border-top:4px solid #C4571C}
 .scard:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(20,20,42,0.12)}
 .scard .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:500;letter-spacing:0.13em;text-transform:uppercase;color:#C4571C}
 .scard h3{font-size:22px;font-weight:600;margin:10px 0 8px;letter-spacing:-0.015em}
@@ -97,8 +97,8 @@ h1{font-size:38px;font-weight:300;line-height:1.14;letter-spacing:-0.025em;margi
 .again{margin-top:22px;font-size:14.5px}
 .again button{background:none;border:0;color:#8A8478;cursor:pointer;font-size:14.5px;text-decoration:underline;padding:0}
 .again button:hover{color:#16181F}
+@media(max-width:900px){.scen{grid-template-columns:1fr}}
 @media(max-width:700px){
-  .scen{grid-template-columns:1fr}
   h1{font-size:30px}
   .qtext{font-size:21px}
   .resbox{padding:30px 24px}
@@ -163,6 +163,11 @@ body{min-height:100dvh;display:flex;flex-direction:column}
         <h3 data-ui="scRansomT">Ransomware attack</h3>
         <p data-ui="scRansomD">Systems encrypted, sales stopped: can you recover — and how many days would it take?</p>
       </button>
+      <button class="scard" onclick="startTrack('cloud')">
+        <span class="tag" data-ui="tagCloud">Infrastructure threat</span>
+        <h3 data-ui="scCloudT">Cloud region lost</h3>
+        <p data-ui="scCloudD">The provider's region is down and may not be restored. Do you have a backup copy, a recovery site and a person responsible for the decision to switch?</p>
+      </button>
     </div>
     <p class="note" data-ui="privacy">No personal data is collected. Anonymous statistics only.</p>
     <div class="method">
@@ -202,7 +207,7 @@ body{min-height:100dvh;display:flex;flex-direction:column}
       <div class="t" id="r-cta-t"></div>
       <a class="btn" id="r-cta-btn" href="index.html#contacts"></a>
     </div>
-    <div class="again"><button onclick="restart()" data-ui="again">Take the other scenario →</button></div>
+    <div class="again"><button onclick="restart()" data-ui="again">Take another scenario →</button></div>
   </div>
 </section>
 
@@ -222,11 +227,12 @@ introSub:"5 minutes, plain language, no email required. You will see your readin
 tagPhys:"Physical threat",tagCyber:"Cyber threat",
 scDroneT:"Drone / UAV incident",scDroneD:"An impact near your facility: fire, evacuation, site shutdown — and days of lost production.",
 scRansomT:"Ransomware attack",scRansomD:"Systems encrypted, sales stopped: can you recover — and how many days would it take?",
+tagCloud:"Infrastructure threat",scCloudT:"Cloud region lost",scCloudD:"The provider's region is down and may not be restored. Do you have a backup copy, a recovery site and a person responsible for the decision to switch?",
 privacy:"No personal data is collected. Anonymous statistics only.",
 btnBack:"Back",btnNext:"Next",btnShow:"Show my result",
 qOf:function(i,n){return "Question "+i+" of "+n;},
 levelWord:"Level",scoreOf:function(s,m){return s+" <small>/ "+m+"</small>";},
-gapsTitle:"Top gaps to close first",again:"Take the other scenario →",
+gapsTitle:"Top gaps to close first",again:"Take another scenario →",
 ctaLow:"Get a clear picture: a remote gap assessment maps your gaps in money terms.",
 ctaLowBtn:"Request a gap assessment",
 ctaHigh:"Keep your readiness visible: one board-level dashboard, updated monthly.",
@@ -238,11 +244,12 @@ introSub:"خمس دقائق، بلغة واضحة، دون بريد إلكترو
 tagPhys:"تهديد مادي",tagCyber:"تهديد سيبراني",
 scDroneT:"حادث طائرة مسيرة",scDroneD:"سقوط قرب منشأتكم: حريق وإخلاء وإغلاق للموقع — وأيام من الإنتاج الضائع.",
 scRansomT:"هجوم برمجية فدية",scRansomD:"الأنظمة مشفرة والمبيعات متوقفة: هل يمكنكم التعافي — وكم يوماً سيستغرق؟",
+tagCloud:"تهديد للبنية التحتية",scCloudT:"فقدان المنطقة السحابية",scCloudD:"منطقة المزود متوقفة وقد لا تُستعاد. هل لديكم نسخة احتياطية وموقع بديل للتعافي وشخص مسؤول عن قرار النقل؟",
 privacy:"لا نجمع أي بيانات شخصية. إحصاءات مجهولة فقط.",
 btnBack:"السابق",btnNext:"التالي",btnShow:"أظهر نتيجتي",
 qOf:function(i,n){return "السؤال "+i+" من "+n;},
 levelWord:"المستوى",scoreOf:function(s,m){return s+" <small>/ "+m+"</small>";},
-gapsTitle:"أهم الفجوات التي تُغلق أولاً",again:"جرّبوا السيناريو الآخر ←",
+gapsTitle:"أهم الفجوات التي تُغلق أولاً",again:"جرّبوا سيناريو آخر ←",
 ctaLow:"احصلوا على صورة واضحة: تقييم فجوات عن بُعد يحدد فجواتكم بلغة المال.",
 ctaLowBtn:"اطلبوا تقييم الفجوات",
 ctaHigh:"أبقوا جاهزيتكم مرئية: لوحة واحدة لمجلس الإدارة تُحدَّث شهرياً.",
@@ -335,6 +342,44 @@ drone:[
 {q:{en:"Have you run a drill for the chain 'UAV impact → fire → downtime' (or a fire drill including it)?",ar:"هل أجريتم تمريناً لسلسلة «سقوط مسيرة ← حريق ← توقف» (أو تمرين حريق يشملها)؟"},
  o:[{t:{en:"Yes",ar:"نعم"},p:2},{t:{en:"Only standard fire drills",ar:"تمارين حريق قياسية فقط"},p:1},{t:{en:"No",ar:"لا"},p:0}],
  hl:{en:"One drill connects every link of the chain — from the mesh on the roof to the call to your insurer.",ar:"تمرين واحد يربط حلقات السلسلة كلها — من الشبكة على السطح إلى الاتصال بشركة التأمين."}}
+],
+cloud:[
+{q:{en:"Do you know how much your business loses for each day your cloud systems are down?",ar:"هل تعرفون كم يخسر عملكم عن كل يوم تتعطل فيه أنظمتكم السحابية؟"},
+ o:[{t:{en:"Yes, calculated and kept up to date",ar:"نعم، محسوبة ومحدّثة"},p:2},{t:{en:"Roughly, a gut feeling",ar:"تقريبياً، تقدير حدسي"},p:1},{t:{en:"No",ar:"لا"},p:0}],
+ hl:{en:"Without the cost of a downtime day you cannot tell how serious the loss would be or how much to spend on protection.",ar:"دون معرفة تكلفة يوم التوقف لا يمكن تقدير حجم الخسارة ولا المبلغ المناسب للحماية."}},
+{q:{en:"Do you keep a copy of critical data outside your main cloud region?",ar:"هل تحتفظون بنسخة من البيانات الحرجة خارج منطقتكم السحابية الرئيسية؟"},flag:true,
+ o:[{t:{en:"Yes, in another region, with another provider or on our own site",ar:"نعم، في منطقة أخرى أو لدى مزود آخر أو في موقعنا"},p:2},{t:{en:"We have backups, but in the same region",ar:"لدينا نسخ لكن في المنطقة نفسها"},p:1},{t:{en:"No / not sure",ar:"لا / لست متأكداً"},p:0}],
+ hl:{en:"CRITICAL: a backup in the same region is lost together with the original.",ar:"حرج: النسخة الموجودة في المنطقة نفسها تضيع مع الأصل."}},
+{q:{en:"When did you last actually restore a critical system in a different region or at a different site?",ar:"متى كانت آخر مرة استعدتم فيها فعلياً نظاماً حرجاً في منطقة أخرى أو موقع بديل؟"},
+ o:[{t:{en:"Within the last 12 months",ar:"خلال الاثني عشر شهراً الماضية"},p:2},{t:{en:"Longer ago, or only part of a system",ar:"قبل ذلك، أو جزءاً من النظام فقط"},p:1},{t:{en:"Never",ar:"أبداً"},p:0}],
+ hl:{en:"A successful backup report only confirms that a copy was made. A test restore shows whether that copy works.",ar:"تقرير النسخ الناجح يؤكد فقط أن النسخة أُنشئت. أما الاستعادة التجريبية فتُظهر ما إذا كانت النسخة صالحة للعمل."}},
+{q:{en:"Is there a set time after which you stop waiting for the provider and start recovery at another site?",ar:"هل توجد مهلة محددة تتوقفون بعدها عن انتظار المزود وتبدأون التعافي في موقع آخر؟"},flag:true,
+ o:[{t:{en:"Yes, it is set in our documents",ar:"نعم، محددة في وثائقنا"},p:2},{t:{en:"We would decide depending on the situation",ar:"سنقرر حسب الوضع"},p:1},{t:{en:"No",ar:"لا"},p:0}],
+ hl:{en:"CRITICAL: recovery on the provider's side can take months. In 2026 one large provider needed about six months to announce that it could not restore a Gulf region.",ar:"حرج: قد يستغرق التعافي لدى المزود أشهراً. في ٢٠٢٦ احتاج مزود كبير إلى نحو ستة أشهر ليعلن أنه لا يستطيع استعادة منطقة في الخليج."}},
+{q:{en:"Is there a person responsible for declaring the region lost and moving operations to the backup site, without a meeting?",ar:"هل يوجد شخص مسؤول مخوّل بإعلان فقدان المنطقة ونقل العمليات إلى الموقع البديل دون اجتماع؟"},
+ o:[{t:{en:"Yes, and a deputy is appointed",ar:"نعم، وله نائب معيّن"},p:2},{t:{en:"Yes, but there is no deputy",ar:"نعم، لكن دون نائب"},p:1},{t:{en:"No",ar:"لا"},p:0}],
+ hl:{en:"If nobody has the right to decide, everyone will wait, and the business pays for every hour of waiting.",ar:"إذا لم يملك أحد صلاحية القرار، سينتظر الجميع، ويدفع العمل ثمن كل ساعة انتظار."}},
+{q:{en:"If your main region is gone, can you still log in and reach your encryption keys, settings and installation files?",ar:"إذا فُقدت منطقتكم الرئيسية، هل يمكنكم تسجيل الدخول والوصول إلى مفاتيح التشفير والإعدادات وملفات التثبيت؟"},flag:true,
+ o:[{t:{en:"Yes, kept outside the region and tested",ar:"نعم، محفوظة خارج المنطقة ومجربة"},p:2},{t:{en:"Partially (some yes, some no)",ar:"جزئياً (بعضها)"},p:1},{t:{en:"No / don't know",ar:"لا / لا أعلم"},p:0}],
+ hl:{en:"CRITICAL: without the encryption keys a backup is useless. Keep keys and logins outside the main region.",ar:"حرج: النسخة الاحتياطية بلا فائدة دون مفاتيح التشفير. احفظوا المفاتيح وبيانات الدخول خارج المنطقة الرئيسية."}},
+{q:{en:"Do you know which of your key services and suppliers run in the same cloud region as you?",ar:"هل تعرفون أي خدماتكم ومورديكم الرئيسيين يعملون في المنطقة السحابية نفسها؟"},
+ o:[{t:{en:"Yes, there is a list and we keep it current",ar:"نعم، لدينا قائمة ونحدّثها"},p:2},{t:{en:"Only the main ones",ar:"الرئيسيون فقط"},p:1},{t:{en:"No",ar:"لا"},p:0}],
+ hl:{en:"Payments, payroll and customer service may belong to different suppliers and still stop on the same day.",ar:"قد تكون المدفوعات والرواتب وخدمة العملاء لدى موردين مختلفين، ومع ذلك تتوقف في اليوم نفسه."}},
+{q:{en:"Could you still sell and serve clients for several days without your cloud systems (emergency mode, ~30% capacity)?",ar:"هل يمكنكم البيع وخدمة العملاء لعدة أيام دون أنظمتكم السحابية (وضع الطوارئ، ~٣٠٪ من الطاقة)؟"},
+ o:[{t:{en:"Yes, described and tried",ar:"نعم، موصوف ومجرب"},p:2},{t:{en:"In theory",ar:"نظرياً"},p:1},{t:{en:"No",ar:"لا"},p:0}],
+ hl:{en:"Moving systems to another region takes time. Until the move is complete, the company can work and earn only in emergency mode, so prepare that mode in advance.",ar:"نقل الأنظمة إلى منطقة أخرى يحتاج وقتاً. وحتى اكتمال النقل لن تتمكن الشركة من العمل وتحقيق الإيرادات إلا في وضع الطوارئ، لذلك يجب إعداده مسبقاً."}},
+{q:{en:"Are RTO and RPO (recovery time and acceptable data loss) set for the loss of the whole region?",ar:"هل حُددت أهداف زمن التعافي وحد فقدان البيانات المقبول لحالة فقدان المنطقة بأكملها؟"},
+ o:[{t:{en:"Yes, agreed with the business",ar:"نعم، متفق عليها مع إدارة الأعمال"},p:2},{t:{en:"Only for smaller failures",ar:"للأعطال الأصغر فقط"},p:1},{t:{en:"No / don't know",ar:"لا / لا أعلم"},p:0}],
+ hl:{en:"A 4-hour RTO means little if there is no place to recover to.",ar:"هدف تعافٍ من أربع ساعات لا يعني الكثير إذا لم يوجد مكان تتعافون فيه."}},
+{q:{en:"Have you checked whether you may move your data to another country if your region is lost?",ar:"هل تحققتم مما إذا كان يُسمح لكم بنقل بياناتكم إلى دولة أخرى إذا فُقدت منطقتكم؟"},
+ o:[{t:{en:"Yes, confirmed with legal or the regulator",ar:"نعم، مؤكد مع الإدارة القانونية أو الجهة التنظيمية"},p:2},{t:{en:"We believe we may",ar:"نعتقد أنه مسموح"},p:1},{t:{en:"No / don't know",ar:"لا / لا نعلم"},p:0}],
+ hl:{en:"Data location rules can block the move on the very day you need it. Get the answer before the incident.",ar:"قواعد موقع البيانات قد تمنع النقل في اليوم الذي تحتاجونه فيه. احصلوا على الإجابة قبل الحادث."}},
+{q:{en:"Does your insurance cover business interruption caused by an outage at your cloud provider, including damage from war or a drone strike?",ar:"هل يغطي تأمينكم انقطاع الأعمال الناتج عن توقف مزود السحابة بما في ذلك أضرار الحرب أو ضربة مسيرة؟"},
+ o:[{t:{en:"Yes, we checked the policy terms",ar:"نعم، راجعنا شروط الوثيقة"},p:2},{t:{en:"We believe so",ar:"نعتقد ذلك"},p:1},{t:{en:"No / don't know",ar:"لا / لا نعلم"},p:0}],
+ hl:{en:"War exclusions and limits on supplier failures are common in insurance policies. Read yours before you rely on it.",ar:"استثناءات الحرب وحدود التغطية لأعطال الموردين شائعة في وثائق التأمين. اقرأوا وثيقتكم قبل الاعتماد عليها."}},
+{q:{en:"In the last year, have you run an exercise based on a scenario where the cloud region could not be restored?",ar:"هل أجريتم خلال السنة الماضية تمريناً على سيناريو تتعذر فيه استعادة المنطقة السحابية؟"},
+ o:[{t:{en:"Yes, with leadership",ar:"نعم، بمشاركة القيادة"},p:2},{t:{en:"Only inside IT",ar:"داخل تقنية المعلومات فقط"},p:1},{t:{en:"No",ar:"لا"},p:0}],
+ hl:{en:"Exercises usually assume that the provider will restore the service. Run one without that assumption.",ar:"تفترض التمارين عادةً أن المزود سيستعيد الخدمة. أجروا تمريناً دون هذا الافتراض."}}
 ]};
 
 /* ============ RESULTS ============ */
@@ -372,6 +417,23 @@ drone:[
 {v:{en:"Benchmark readiness. Maintain it with monitoring and exercises.",ar:"جاهزية نموذجية. حافظوا عليها بالمراقبة والتمارين."},
  t:{en:"A rare level of maturity. Next: regular checks and comparable metrics across all sites.",ar:"مستوى نضج نادر. التالي: فحص منتظم ومقاييس قابلة للمقارنة عبر المنشآت."},
  r:{en:"A resilience index per site, updated monthly, with regular audits.",ar:"مؤشر مرونة لكل منشأة، يُحدَّث شهرياً، مع تدقيق منتظم."},cta:"high"}
+],
+cloud:[
+{v:{en:"Losing the region would stop your business, and some data could not be recovered.",ar:"فقدان المنطقة سيوقف عملكم، ولن يمكن استعادة بعض البيانات."},
+ t:{en:"Your recovery depends entirely on the provider. If it cannot restore the region, you have neither a backup copy nor a recovery site.",ar:"يعتمد تعافيكم كلياً على المزود. إذا لم يستطع استعادة المنطقة، فليست لديكم نسخة احتياطية ولا موقع بديل."},
+ r:{en:"Start with two steps: keep a copy of critical data outside the region and set a time limit for waiting for the provider.",ar:"ابدأوا بخطوتين: احفظوا نسخة من البيانات الحرجة خارج المنطقة وحددوا مهلة لانتظار المزود."},cta:"low"},
+{v:{en:"Some protection exists, but it only covers a short outage.",ar:"توجد عناصر حماية، لكنها تغطي انقطاعاً قصيراً فقط."},
+ t:{en:"Your backups or plans assume that the provider will restore the service. Responsibility for the decision to switch is not fixed, so the first days may be lost.",ar:"تفترض نسخكم أو خططكم أن المزود سيستعيد الخدمة. مسؤولية قرار النقل غير محددة، وقد تضيع الأيام الأولى."},
+ r:{en:"Restore one critical system outside your region and name the person responsible for the decision to switch.",ar:"استعيدوا نظاماً حرجاً واحداً خارج منطقتكم وحددوا الشخص المسؤول عن قرار النقل."},cta:"low"},
+{v:{en:"The main elements are in place. Combine them into one plan for losing the region.",ar:"العناصر الأساسية موجودة. اجمعوها في خطة واحدة لحالة فقدان المنطقة."},
+ t:{en:"The move to another region may still be stopped by suppliers, missing access keys or data location rules.",ar:"قد يتعطل النقل إلى منطقة أخرى بسبب الموردين أو غياب مفاتيح الوصول أو قواعد موقع البيانات."},
+ r:{en:"Run an exercise with leadership where the region cannot be restored. It will show the gaps.",ar:"أجروا تمريناً مع القيادة تتعذر فيه استعادة المنطقة. سيكشف الفجوات."},cta:"low"},
+{v:{en:"Good level. Test how the move to another region works in practice.",ar:"مستوى جيد. اختبروا عملياً النقل إلى منطقة أخرى."},
+ t:{en:"The system is built. Usual weak spots: suppliers in the same region, old restore tests and insurance terms.",ar:"النظام مبني. نقاط الضعف المعتادة: موردون في المنطقة نفسها، واختبارات استعادة قديمة، وشروط التأمين."},
+ r:{en:"Test recovery in the second region regularly and keep the recovery metrics on one dashboard.",ar:"اختبروا الاستعادة في المنطقة الثانية بانتظام واجمعوا مقاييس التعافي في لوحة واحدة."},cta:"high"},
+{v:{en:"You can keep working even if the region is lost. Keep this level.",ar:"يمكنكم مواصلة العمل حتى عند فقدان المنطقة. حافظوا على هذا المستوى."},
+ t:{en:"A mature system. The remaining risk is change: a new service or supplier may make you dependent on one region again.",ar:"نظام ناضج. الخطر المتبقي هو التغيير: قد تجعلكم خدمة جديدة أو مورد جديد تعتمدون على منطقة واحدة من جديد."},
+ r:{en:"Monitor your resilience index monthly and review cloud dependencies once a year.",ar:"راقبوا مؤشر المرونة شهرياً وراجعوا الاعتماد على السحابة مرة في السنة."},cta:"high"}
 ]};
 
 /* ============ STATE ============ */
@@ -483,7 +545,13 @@ async function postWorker(body, tries){
   }
   return null;
 }
-function trackName(){ return track==="drone"?"ORG-DRONE":"ORG-RANSOM"; }
+/* Имена сценариев для статистики и уведомлений. Новый сценарий: строка здесь, карточка, UI, Q и RES. */
+var TRACKS={
+ drone:{id:"ORG-DRONE",title:"ДРОН",ru:"дрон / БПЛА"},
+ ransom:{id:"ORG-RANSOM",title:"ШИФРОВАЛЬЩИК",ru:"шифровальщик"},
+ cloud:{id:"ORG-CLOUD",title:"ОБЛАКО",ru:"потеря облачного региона"}
+};
+function trackName(){ return TRACKS[track].id; }
 function sendQuizCompleted(c,lv){
   if(sentCompleted) return; sentCompleted=true;
   try{
@@ -512,7 +580,7 @@ function sendResultNotification(c,lv,rr){
       /* Событие диагностики, а не заявка: контакта здесь нет и быть не
          должно. По этому признаку приемник не требует почту.        */
       type:"quiz",
-      formTitle:"risk-place.org — квиз пройден ("+(track==="drone"?"ДРОН":"ШИФРОВАЛЬЩИК")+")",
+      formTitle:"risk-place.org — квиз пройден ("+TRACKS[track].title+")",
       name:"Диагностика (без контакта)", company:"—", email:"—",
       /* В строке «Рекомендуем» должна стоять услуга, а не код
          сценария: сценарий выведен отдельной строкой ниже.      */
@@ -522,7 +590,7 @@ function sendResultNotification(c,lv,rr){
       level:"Level "+lv.n+" — "+lv.en,
       description:rr.v.en,
       risks:gapsTxt,
-      comment:"Сценарий: "+(track==="drone"?"дрон / БПЛА":"шифровальщик"),
+      comment:"Сценарий: "+TRACKS[track].ru,
       recommendations:(isLow?u.ctaLow:u.ctaHigh),
       answers:quizAnswersText()
     });
